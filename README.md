@@ -13,7 +13,7 @@ sudo ./mycontainer run anteman-linux-image bash
 ```
 Namnet *mycontainer* är helt valbart till vad du vill.
 
-`bash`är det skal som jag kör i min avbild, om man gör en egen avbild med något annat skal så använder man det namnet... 
+`bash`är den terminal/skal som jag kör i min avbild, om man gör en egen avbild med något annat program så använder man det namnet... 
 
 Min linux-avbild är paketerad som en `.tar.gz` och packas upp i min container så om man vill kan man använda sin egen avbild så länge den är paketerad som en `.tar.gz` utan filändelsen `.tar.gz`
 
