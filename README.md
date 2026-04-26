@@ -1,7 +1,7 @@
 # Experiment med Container och system-avbild
 #### Ett litet experiment med att bygga en egen container liknande Docker i Go och en avbild med ett minimalt linux-system som jag också byggt själv
 
-Jag har byggt min container efter att ha tittat på en föreläsning av ***Liz Rice*** och därefter moderniserat hennes version till att fungera med cgroups v2
+Jag har byggt min container efter att ha tittat på ett föredrag av ***Liz Rice*** och därefter moderniserat hennes version till att fungera med cgroups v2
 
 - Jag har kompilerat go-filen med: 
 ```bash
